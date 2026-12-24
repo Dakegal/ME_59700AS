@@ -1,0 +1,4 @@
+ task 3 incomplete. Ball detected and position publishing however navigation script incomplete
+-Current version compute best viewpoint and navigate to them. at view point transition into "scanning" and publish position of discoverd balls
+-camera still picking up some color noise occasionaly
+

@@ -1,0 +1,40 @@
+# ROS 2 build output
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+/lab4_ws/src/vision_opencv/
+
+# Colcon and ROS
+COLCON_IGNORE
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archived submission/build artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ROS bag recordings
+bag_files/
+19/bag_files/
+*.db3
+metadata.yaml
+
+# Duplicate and scratch workspaces
+try/
+ros2_ws/
+sim_ws/
+submission/
+
+/videos/
