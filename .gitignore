@@ -37,4 +37,7 @@ ros2_ws/
 sim_ws/
 submission/
 
-/videos/
+/videos/*
+!/videos/compressed/
+/videos/compressed/*
+!/videos/compressed/*.mp4
