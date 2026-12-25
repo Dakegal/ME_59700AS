@@ -38,14 +38,12 @@ The project implements exploration and path planning in custom ROS 2 nodes, whil
 
 ## Lab video demonstrations
 
-### Hardware
-
-- **Hardware demonstration:** *Placeholder — physical TurtleBot Lab 3 or Lab 4 hardware recording.*
-
 ### Lab 3 — Autonomous navigation in simulation
 
 - **Demo:** [Watch the Lab 3 simulation demo](./videos/compressed/lab3-autonomous-navigation-simulation.mp4). The video shows the free-space node map, a selected RViz goal, the planned A* route, and the TurtleBot following the route.
 - **Method:** The [`auto_navigator.py`](./lab3_ws/src/task_4/task_4/auto_navigator.py) node loads the simulation map, inflates obstacles to account for the robot radius, and identifies robot-sized free cells as graph nodes. It receives the robot pose from AMCL and a goal pose from RViz, connects adjacent free nodes, and uses a custom Euclidean-heuristic A* search to build a path. A pure-pursuit-style waypoint follower publishes `/robot/cmd_vel` commands; after planning, the node asks for confirmation before following the path and stops within 0.15 m of the final goal.
+
+Lab 3 hardware demonstration: [Watch the TurtleBot 4 hardware autonomous-navigation demo](./videos/compressed/lab3-hardware-navigation.mp4). The robot localizes against the provided classroom map. After setting its initial pose in RViz, the operator selects a goal pose there; the custom A* planner and path follower then navigate the robot toward it
 
 ### Lab 4, Task 5 — Red-triangle detection
 
